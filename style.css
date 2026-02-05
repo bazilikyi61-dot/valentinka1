@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #ffe6e6; /* Светло-розовый фон */
+    font-family: 'Arial', sans-serif;
+}
+
+.game-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+}
+
+#score {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #ff4d6d;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 100;
+}
+
+#catcher {
+    position: absolute;
+    bottom: 20px;
+    font-size: 80px; /* Размер твоей "корзинки" */
+    width: 100px;
+    text-align: center;
+    cursor: none;
+    z-index: 50;
+}
+
+.falling-item {
+    position: absolute;
+    font-size: 50px; /* Размер падающих предметов */
+    user-select: none;
+}
+
+#message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 0 50px rgba(255, 77, 109, 0.5);
+    z-index: 200;
+}
+
+.hidden { display: none; }
